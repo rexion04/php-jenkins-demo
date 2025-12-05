@@ -1,0 +1,15 @@
+{
+    "name": "imyoga/php-jenkins-demo",
+    "autoload": {
+        "psr-4": {
+            "Imyoga\\PhpJenkinsDemo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Prayoga Nanda Wiranata",
+            "email": "masihkuliah@gmail.com"
+        }
+    ],
+    "require": {}
+}
